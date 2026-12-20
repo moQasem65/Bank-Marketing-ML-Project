@@ -1,0 +1,7 @@
+task,model,selection_metric,validation_score,test_score,gap
+regression,XGBoost_tuned,rmse,3009.429503002217,2887.546656211531,-121.8828
+regression,XGBoost_tuned,mae,1501.1224245188641,1495.708263594941,-5.4142
+regression,XGBoost_tuned,r2,0.03627344143982347,0.04040785507058775,0.0041
+classification,XGBoost_tuned,roc_auc,0.7988838212262082,0.8045711891270613,0.0057
+classification,XGBoost_tuned,f1,0.32246270987720144,0.33286516853932585,0.0104
+classification,XGBoost_tuned,accuracy,0.8938011703417059,0.8949463673559659,0.0011

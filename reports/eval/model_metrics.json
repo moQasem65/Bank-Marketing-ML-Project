@@ -1,0 +1,72 @@
+{
+  "classification": {
+    "LogisticRegression": {
+      "validation_roc_auc": 0.7627453102893343,
+      "validation_pr_auc": 0.40086258681334824,
+      "validation_f1_at_050": 0.2740795834882856,
+      "test_roc_auc": 0.7720636401191743,
+      "test_pr_auc": 0.41111525023873585,
+      "test_f1_at_050": 0.27761194029850744
+    },
+    "DecisionTreeClassifier": {
+      "validation_roc_auc": 0.7414881669179602,
+      "validation_pr_auc": 0.36415825226915005,
+      "validation_f1_at_050": 0.31218140270697836,
+      "test_roc_auc": 0.7248301103321092,
+      "test_pr_auc": 0.3410950012268946,
+      "test_f1_at_050": 0.32326071679550245
+    },
+    "AdaBoostClassifier": {
+      "validation_roc_auc": 0.7819716370669989,
+      "validation_pr_auc": 0.4092813858991644,
+      "validation_f1_at_050": 0.3262922891980079,
+      "test_roc_auc": 0.7918943008689497,
+      "test_pr_auc": 0.42754264410710396,
+      "test_f1_at_050": 0.33220338983050846
+    },
+    "XGBoostClassifier": {
+      "validation_roc_auc": 0.7984962040495599,
+      "validation_pr_auc": 0.4463706711865585,
+      "validation_f1_at_050": 0.34472155790912196,
+      "test_roc_auc": 0.8064824404927481,
+      "test_pr_auc": 0.4712456300736655,
+      "test_f1_at_050": 0.3602991162474507
+    },
+    "XGBoostTuned": {
+      "validation_roc_auc": 0.7986796039979058,
+      "validation_pr_auc": 0.44505308003864763,
+      "validation_f1_at_050": 0.32269441015693884,
+      "test_roc_auc": 0.8045711891270613,
+      "test_pr_auc": 0.46744415283384255,
+      "test_f1_at_050": 0.33286516853932585
+    }
+  },
+  "regression": {
+    "LinearRegression": {
+      "test_rmse": 2893.4515092031684,
+      "test_mae": 1510.785853287177,
+      "test_r2": 0.036479229986596806
+    },
+    "DecisionTreeRegressor": {
+      "test_rmse": 2900.349698317871,
+      "test_mae": 1510.340625310525,
+      "test_r2": 0.031879552831019065
+    },
+    "AdaBoostRegressor": {
+      "test_rmse": 2999.756412676463,
+      "test_mae": 1806.270316048488,
+      "test_r2": -0.035620514452656904
+    },
+    "XGBoostRegressor": {
+      "test_rmse": 2887.399901685591,
+      "test_mae": 1495.3475460451973,
+      "test_r2": 0.040505391788439704
+    }
+  },
+  "splits": {
+    "validation_rows": 36168,
+    "test_rows": 9043,
+    "cv_folds": 5,
+    "random_state": 42
+  }
+}

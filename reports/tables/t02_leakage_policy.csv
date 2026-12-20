@@ -1,0 +1,4 @@
+task,target,prediction timing,excluded columns,engineered features allowed
+Classification,y (yes/no),was the client subscribed to a term deposit,drop the label y and duration (known only after the call ends),"was_previously_contacted, num_loans, contact_intensity"
+Regression,balance (EUR),account balance snapshot at last contact,"drop y, duration, contact/day/month/campaign, balance_to_age_ratio","was_previously_contacted, num_loans"
+Clustering,none (unsupervised),client segments,"drop y, balance, duration, contact/day/month/campaign, balance_to_age_ratio","was_previously_contacted, num_loans"

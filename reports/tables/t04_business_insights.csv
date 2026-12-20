@@ -1,0 +1,6 @@
+insight,evidence,recommended action
+Prior-success list first,"Clients with poutcome = success convert at 64.7% vs 9.2% for never-contacted clients, on 1,511 records.",Call that list first in every future campaign; it is the highest-yield segment in the file.
+Re-time the calendar,"mar/sep/oct/dec convert at 52.0/46.5/43.8/46.7% but carry only 2,008 contacts; may carries 13,766 at 6.7%.",Shift a slice of May volume into the high-yield months and re-measure conversion on equal call counts.
+Cap contacts per client,Conversion falls from 14.6% at contact 1 to 4.2% at contact 10+; 39% of the file is first-contact traffic.,Set a hard cap (3-4 attempts) and spend the freed capacity on untouched clients.
+Stop treating overdrawn clients as bad data,"3,766 clients (8.3%) have a negative balance and their own distinct conversion behaviour.",Keep them in the model and in the campaign; segment on balance sign rather than deleting the rows.
+Target the two small high-yield segments,"Students 28.7% and retired 22.8% vs blue-collar 7.3%; together 3,202 clients.",Build a dedicated small-batch script for students and retirees instead of folding them into the mass campaign.

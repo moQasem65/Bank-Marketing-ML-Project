@@ -1,0 +1,16 @@
+feature,importance
+poutcome_success,0.36162153
+contact_unknown,0.09714947
+num_loans,0.08475641
+month_mar,0.04214613
+month_aug,0.03463134
+month_oct,0.027912963
+month_jun,0.02578059
+month_apr,0.025590818
+month_sep,0.024006417
+month_feb,0.020520393
+contact_cellular,0.018044027
+contact_intensity,0.015781315
+month_nov,0.013977928
+age,0.013552246
+month_dec,0.013042092
